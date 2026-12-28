@@ -1,0 +1,7 @@
+naira_200_old
+naira_200_new
+naira_500_old
+naira_500_new
+naira_1000_old
+naira_1000_new
+unclear_background

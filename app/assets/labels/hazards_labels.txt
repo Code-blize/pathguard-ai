@@ -1,0 +1,5 @@
+open_gutter
+head_level_obstacle
+stairs_steps
+vehicle
+person
