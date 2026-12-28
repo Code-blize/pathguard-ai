@@ -7,6 +7,7 @@ Offline-first Flutter Android app (`minSdk 24+`, portrait locked) for blind and 
 - [Mobile & Accessibility UX Spec + TalkBack Table](docs/MOBILE_ACCESSIBILITY_SPEC.md)
 - [Model-to-App LiteRT Contract (`NCHW`, `w8a32` & INT8 NMS)](docs/MODEL_TO_APP_CONTRACT.md)
 - [Audio/Haptic Matrix, Anti-Spam Engine & Offline SOS Spec](docs/AUDIO_HAPTIC_AND_SOS_SPEC.md)
+- [Testing One — Flutter App Demo Video](docs/demos/testing_one_flutter_app.mp4)
 
 ## Quick Start
 
